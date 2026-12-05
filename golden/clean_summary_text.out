@@ -1,0 +1,10 @@
+Moves  22
+Time (feed-only)  0:00:09  (9.26 s)
+Time (accel)  0:00:10  (9.92 s)
+Filament  7.18 mm  (extruded 9.58 mm, retracted 2.40 mm)
+Volume  17.270 mm3
+Mass  0.021 g
+Peak flow  2.40 mm3/s (line 10)
+Retractions  3
+Layers  3
+GCA002 warning line 32: unsupported command M84; ignored

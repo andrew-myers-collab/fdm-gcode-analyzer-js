@@ -1,0 +1,214 @@
+[
+  {
+    "name": "clean_summary_text",
+    "args": [
+      "summary",
+      "square.gcode"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "clean_summary_json",
+    "args": [
+      "summary",
+      "square.gcode",
+      "--format",
+      "json"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "clean_layers_text",
+    "args": [
+      "layers",
+      "square.gcode"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "clean_layers_csv",
+    "args": [
+      "layers",
+      "square.gcode",
+      "--format",
+      "csv"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "clean_layers_json",
+    "args": [
+      "layers",
+      "square.gcode",
+      "--format",
+      "json"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "clean_check",
+    "args": [
+      "check",
+      "square.gcode"
+    ],
+    "exit": 3
+  },
+  {
+    "name": "defects_summary_text",
+    "args": [
+      "summary",
+      "defects.gcode"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "defects_summary_json",
+    "args": [
+      "summary",
+      "defects.gcode",
+      "--format",
+      "json"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "defects_layers_text",
+    "args": [
+      "layers",
+      "defects.gcode"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "defects_check",
+    "args": [
+      "check",
+      "defects.gcode"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "travel_summary_text",
+    "args": [
+      "summary",
+      "travel_only.gcode"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "travel_summary_json",
+    "args": [
+      "summary",
+      "travel_only.gcode",
+      "--format",
+      "json"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "travel_layers_csv",
+    "args": [
+      "layers",
+      "travel_only.gcode",
+      "--format",
+      "csv"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "travel_check",
+    "args": [
+      "check",
+      "travel_only.gcode"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "edge_summary_json",
+    "args": [
+      "summary",
+      "edge.gcode",
+      "--format",
+      "json"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "edge_summary_text",
+    "args": [
+      "summary",
+      "edge.gcode"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "edge_layers_text",
+    "args": [
+      "layers",
+      "edge.gcode"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "edge_layers_csv",
+    "args": [
+      "layers",
+      "edge.gcode",
+      "--format",
+      "csv"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "edge_check",
+    "args": [
+      "check",
+      "edge.gcode"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "opts_summary_json",
+    "args": [
+      "summary",
+      "square.gcode",
+      "--format",
+      "json",
+      "--diameter",
+      "2.85",
+      "--density",
+      "1.05",
+      "--accel",
+      "500",
+      "--max-flow",
+      "2",
+      "--bed",
+      "20x20"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "opts_check",
+    "args": [
+      "check",
+      "square.gcode",
+      "--max-flow",
+      "2",
+      "--bed",
+      "20x20"
+    ],
+    "exit": 3
+  },
+  {
+    "name": "opts_default_feed",
+    "args": [
+      "summary",
+      "defects.gcode",
+      "--default-feed",
+      "900",
+      "--format",
+      "json"
+    ],
+    "exit": 1
+  }
+]

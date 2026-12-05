@@ -1,0 +1,66 @@
+{
+  "totals": {
+    "moves": 22,
+    "time_feed_s": 9.255707070523023,
+    "time_accel_s": 9.924264068711928,
+    "extruded_mm": 9.580000000000002,
+    "retracted_mm": 2.4000000000000012,
+    "filament_mm": 7.180000000000001,
+    "volume_mm3": 17.26992386540564,
+    "mass_g": 0.021414705593102996,
+    "peak_flow_mm3_s": 2.399268670716174,
+    "peak_flow_line": 10,
+    "retractions": 3,
+    "layers": 3
+  },
+  "preamble": {
+    "index": 0,
+    "z": null,
+    "height": null,
+    "extruded_mm": 0.0,
+    "t_accel_s": 0.2714213562373095,
+    "t_feed_s": 0.1614213562373095,
+    "peak_flow": null,
+    "retractions": 0
+  },
+  "layers": [
+    {
+      "index": 1,
+      "z": 0.2,
+      "height": 0.2,
+      "extruded_mm": 3.46,
+      "t_accel_s": 2.929803751656514,
+      "t_feed_s": 2.7323809523809524,
+      "peak_flow": 2.399268670716174,
+      "retractions": 1
+    },
+    {
+      "index": 2,
+      "z": 0.4,
+      "height": 0.2,
+      "extruded_mm": 3.460000000000001,
+      "t_accel_s": 2.929803751656514,
+      "t_feed_s": 2.7323809523809524,
+      "peak_flow": 2.399268670716174,
+      "retractions": 1
+    },
+    {
+      "index": 3,
+      "z": 0.6,
+      "height": 0.19999999999999996,
+      "extruded_mm": 2.66,
+      "t_accel_s": 3.7932352091615904,
+      "t_feed_s": 3.6295238095238096,
+      "peak_flow": 2.399268670716174,
+      "retractions": 1
+    }
+  ],
+  "findings": [
+    {
+      "id": "GCA002",
+      "severity": "warning",
+      "line": 32,
+      "message": "unsupported command M84; ignored"
+    }
+  ]
+}

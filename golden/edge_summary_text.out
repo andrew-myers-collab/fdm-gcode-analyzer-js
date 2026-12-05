@@ -1,0 +1,22 @@
+Moves  20
+Time (feed-only)  0:00:14  (14.18 s)
+Time (accel)  0:00:15  (14.80 s)
+Filament  3.91 mm  (extruded 4.71 mm, retracted 0.80 mm)
+Volume  9.400 mm3
+Mass  0.012 g
+Peak flow  28.86 mm3/s (line 29)
+Retractions  2
+Layers  4
+GCA005 info line 5: G20 inch units in use
+GCA007 info line 11: G10 firmware retract; length unknown, counted only
+GCA011 warning line 23: feed <= 0 on a move; time 0 and no flow
+GCA008 warning line 23: extrude move at z 0.000 mm (z <= 0)
+GCA010 warning line 23: extrude ends at X-5.00 Y0.00, outside bed 220x220
+GCA006 warning line 29: flow 28.86 mm3/s > 15.00
+GCA006 warning line 32: flow 20.41 mm3/s > 15.00
+GCA001 error line 33: bad number in word 'X1½'; line skipped
+GCA001 error line 34: no command letter; line skipped
+GCA002 warning line 35: unsupported command G1.5; ignored
+GCA003 warning line 36: arc G3 treated as a straight line to its end point
+GCA002 warning line 37: unsupported command M104; ignored
+GCA010 warning line 38: extrude ends at X300.00 Y10.00, outside bed 220x220

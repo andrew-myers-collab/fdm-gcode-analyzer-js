@@ -1,0 +1,13 @@
+Layer      Z mm   Height   Extruded    Accel s     Feed s  Peak flow  Retr
+  pre                          0.00       0.60       0.53                0
+    1     0.200    0.200       0.67       0.61       0.32      16.00     1
+    2     0.000   -0.200       0.67       0.73       0.69       2.40     0
+    3     0.200    0.200       0.67       7.36       7.33       0.22     0
+GCA004 warning line 6: move with no feed set; using default 1500 mm/min
+GCA001 error line 8: bad number in word 'X1.2.3'; line skipped
+GCA003 warning line 9: arc G2 treated as a straight line to its end point
+GCA006 warning line 11: flow 16.00 mm3/s > 15.00
+GCA007 info line 12: G10 firmware retract; length unknown, counted only
+GCA008 warning line 15: extrude move at z 0.000 mm (z <= 0)
+GCA010 warning line 17: extrude ends at X250.00 Y10.00, outside bed 220x220
+GCA002 warning line 18: unsupported command T1; ignored

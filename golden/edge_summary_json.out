@@ -1,0 +1,148 @@
+{
+  "totals": {
+    "moves": 20,
+    "time_feed_s": 14.176424159286672,
+    "time_accel_s": 14.802288807681126,
+    "extruded_mm": 4.708,
+    "retracted_mm": 0.8,
+    "filament_mm": 3.9080000000000004,
+    "volume_mm3": 9.399841569081511,
+    "mass_g": 0.011655803545661075,
+    "peak_flow_mm3_s": 28.863382504856226,
+    "peak_flow_line": 29,
+    "retractions": 2,
+    "layers": 4
+  },
+  "preamble": {
+    "index": 0,
+    "z": null,
+    "height": null,
+    "extruded_mm": 0.0,
+    "t_accel_s": 1.4723135623730952,
+    "t_feed_s": 1.4342135623730952,
+    "peak_flow": null,
+    "retractions": 0
+  },
+  "layers": [
+    {
+      "index": 1,
+      "z": 0.254,
+      "height": 0.254,
+      "extruded_mm": 2.308,
+      "t_accel_s": 3.317903751656514,
+      "t_feed_s": 3.0986666666666665,
+      "peak_flow": 6.0132046885117125,
+      "retractions": 2
+    },
+    {
+      "index": 2,
+      "z": 0.0,
+      "height": -0.254,
+      "extruded_mm": 0.4,
+      "t_accel_s": 0.034641016151377546,
+      "t_feed_s": 0.0075,
+      "peak_flow": null,
+      "retractions": 0
+    },
+    {
+      "index": 3,
+      "z": 0.3,
+      "height": 0.3,
+      "extruded_mm": 1.2000000000000002,
+      "t_accel_s": 1.2619203541299355,
+      "t_feed_s": 1.080390529679106,
+      "peak_flow": 28.863382504856226,
+      "retractions": 0
+    },
+    {
+      "index": 4,
+      "z": 0.5,
+      "height": 0.2,
+      "extruded_mm": 0.8000000000000003,
+      "t_accel_s": 8.715510123370205,
+      "t_feed_s": 8.555653400567804,
+      "peak_flow": 20.409493497165,
+      "retractions": 0
+    }
+  ],
+  "findings": [
+    {
+      "id": "GCA005",
+      "severity": "info",
+      "line": 5,
+      "message": "G20 inch units in use"
+    },
+    {
+      "id": "GCA007",
+      "severity": "info",
+      "line": 11,
+      "message": "G10 firmware retract; length unknown, counted only"
+    },
+    {
+      "id": "GCA011",
+      "severity": "warning",
+      "line": 23,
+      "message": "feed <= 0 on a move; time 0 and no flow"
+    },
+    {
+      "id": "GCA008",
+      "severity": "warning",
+      "line": 23,
+      "message": "extrude move at z 0.000 mm (z <= 0)"
+    },
+    {
+      "id": "GCA010",
+      "severity": "warning",
+      "line": 23,
+      "message": "extrude ends at X-5.00 Y0.00, outside bed 220x220"
+    },
+    {
+      "id": "GCA006",
+      "severity": "warning",
+      "line": 29,
+      "message": "flow 28.86 mm3/s > 15.00"
+    },
+    {
+      "id": "GCA006",
+      "severity": "warning",
+      "line": 32,
+      "message": "flow 20.41 mm3/s > 15.00"
+    },
+    {
+      "id": "GCA001",
+      "severity": "error",
+      "line": 33,
+      "message": "bad number in word 'X1\u00bd'; line skipped"
+    },
+    {
+      "id": "GCA001",
+      "severity": "error",
+      "line": 34,
+      "message": "no command letter; line skipped"
+    },
+    {
+      "id": "GCA002",
+      "severity": "warning",
+      "line": 35,
+      "message": "unsupported command G1.5; ignored"
+    },
+    {
+      "id": "GCA003",
+      "severity": "warning",
+      "line": 36,
+      "message": "arc G3 treated as a straight line to its end point"
+    },
+    {
+      "id": "GCA002",
+      "severity": "warning",
+      "line": 37,
+      "message": "unsupported command M104; ignored"
+    },
+    {
+      "id": "GCA010",
+      "severity": "warning",
+      "line": 38,
+      "message": "extrude ends at X300.00 Y10.00, outside bed 220x220"
+    }
+  ]
+}

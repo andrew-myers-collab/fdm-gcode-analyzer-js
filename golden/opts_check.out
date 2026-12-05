@@ -1,0 +1,22 @@
+GCA006 warning line 10: flow 2.40 mm3/s > 2.00
+GCA010 warning line 10: extrude ends at X30.00 Y10.00, outside bed 20x20
+GCA006 warning line 11: flow 2.40 mm3/s > 2.00
+GCA010 warning line 11: extrude ends at X30.00 Y30.00, outside bed 20x20
+GCA006 warning line 12: flow 2.40 mm3/s > 2.00
+GCA010 warning line 12: extrude ends at X10.00 Y30.00, outside bed 20x20
+GCA006 warning line 13: flow 2.40 mm3/s > 2.00
+GCA006 warning line 18: flow 2.40 mm3/s > 2.00
+GCA010 warning line 18: extrude ends at X30.00 Y10.00, outside bed 20x20
+GCA006 warning line 19: flow 2.40 mm3/s > 2.00
+GCA010 warning line 19: extrude ends at X30.00 Y30.00, outside bed 20x20
+GCA006 warning line 20: flow 2.40 mm3/s > 2.00
+GCA010 warning line 20: extrude ends at X10.00 Y30.00, outside bed 20x20
+GCA006 warning line 21: flow 2.40 mm3/s > 2.00
+GCA006 warning line 26: flow 2.40 mm3/s > 2.00
+GCA010 warning line 26: extrude ends at X30.00 Y10.00, outside bed 20x20
+GCA006 warning line 27: flow 2.40 mm3/s > 2.00
+GCA010 warning line 27: extrude ends at X30.00 Y30.00, outside bed 20x20
+GCA006 warning line 28: flow 2.40 mm3/s > 2.00
+GCA010 warning line 28: extrude ends at X10.00 Y30.00, outside bed 20x20
+GCA006 warning line 29: flow 2.40 mm3/s > 2.00
+GCA002 warning line 32: unsupported command M84; ignored

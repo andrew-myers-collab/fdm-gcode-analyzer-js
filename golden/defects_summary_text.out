@@ -1,0 +1,17 @@
+Moves  9
+Time (feed-only)  0:00:09  (8.87 s)
+Time (accel)  0:00:09  (9.30 s)
+Filament  2.00 mm  (extruded 2.00 mm, retracted 0.00 mm)
+Volume  4.799 mm3
+Mass  0.006 g
+Peak flow  16.00 mm3/s (line 11)
+Retractions  1
+Layers  3
+GCA004 warning line 6: move with no feed set; using default 1500 mm/min
+GCA001 error line 8: bad number in word 'X1.2.3'; line skipped
+GCA003 warning line 9: arc G2 treated as a straight line to its end point
+GCA006 warning line 11: flow 16.00 mm3/s > 15.00
+GCA007 info line 12: G10 firmware retract; length unknown, counted only
+GCA008 warning line 15: extrude move at z 0.000 mm (z <= 0)
+GCA010 warning line 17: extrude ends at X250.00 Y10.00, outside bed 220x220
+GCA002 warning line 18: unsupported command T1; ignored

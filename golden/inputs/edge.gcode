@@ -1,0 +1,38 @@
+; synthetic edge cases: units, relative moves, dwell, odd words
+(setup block) G21
+N10 G90 *42
+M83
+G20
+G1 X1 Y1 F60
+G1 Z0.01 F30
+G1 X2 E0.02 F90 ; inch units, relative extruder
+G4 P500
+G4 S1.5
+G10
+G11
+G21
+G91
+G1 X10 E0.5 F3000
+G1 X0 Y10 E0.5
+G1 E-0.8
+G1 E0.8
+G90
+G92 X5
+G92
+G28 X
+G1 X-5 Y0 E0.4 F0
+G1 F2400
+G1 Z0.3 E0
+G1 X20 Y20 Z0.3 E0.3
+G1 X20 Y25 E0.3
+G1 X20 Y30 E0.3 ;
+G1 X21 Y30 E0.3
+G1 Z0.5
+G1 X30 Y30 E0.3
+G1 X31 Y31 E0.3 (comment never closed
+G1 X1½ Y2
+X5 Y5
+G1.5 X1
+G3 X5 Y5 I1 J1 E0.1
+M104 S200
+G1 X300 Y10 E0.1

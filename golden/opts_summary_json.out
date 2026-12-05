@@ -1,0 +1,192 @@
+{
+  "totals": {
+    "moves": 22,
+    "time_feed_s": 9.255707070523023,
+    "time_accel_s": 10.536358566101486,
+    "extruded_mm": 9.580000000000002,
+    "retracted_mm": 2.4000000000000012,
+    "filament_mm": 7.180000000000001,
+    "volume_mm3": 45.80406746016566,
+    "mass_g": 0.04809427083317394,
+    "peak_flow_mm3_s": 6.363448090740285,
+    "peak_flow_line": 10,
+    "retractions": 3,
+    "layers": 3
+  },
+  "preamble": {
+    "index": 0,
+    "z": null,
+    "height": null,
+    "extruded_mm": 0.0,
+    "t_accel_s": 0.3763585661014858,
+    "t_feed_s": 0.1614213562373095,
+    "peak_flow": null,
+    "retractions": 0
+  },
+  "layers": [
+    {
+      "index": 1,
+      "z": 0.2,
+      "height": 0.2,
+      "extruded_mm": 3.46,
+      "t_accel_s": 3.1066666666666665,
+      "t_feed_s": 2.7323809523809524,
+      "peak_flow": 6.363448090740285,
+      "retractions": 1
+    },
+    {
+      "index": 2,
+      "z": 0.4,
+      "height": 0.2,
+      "extruded_mm": 3.460000000000001,
+      "t_accel_s": 3.1066666666666665,
+      "t_feed_s": 2.7323809523809524,
+      "peak_flow": 6.363448090740285,
+      "retractions": 1
+    },
+    {
+      "index": 3,
+      "z": 0.6,
+      "height": 0.19999999999999996,
+      "extruded_mm": 2.66,
+      "t_accel_s": 3.9466666666666663,
+      "t_feed_s": 3.6295238095238096,
+      "peak_flow": 6.363448090740285,
+      "retractions": 1
+    }
+  ],
+  "findings": [
+    {
+      "id": "GCA006",
+      "severity": "warning",
+      "line": 10,
+      "message": "flow 6.36 mm3/s > 2.00"
+    },
+    {
+      "id": "GCA010",
+      "severity": "warning",
+      "line": 10,
+      "message": "extrude ends at X30.00 Y10.00, outside bed 20x20"
+    },
+    {
+      "id": "GCA006",
+      "severity": "warning",
+      "line": 11,
+      "message": "flow 6.36 mm3/s > 2.00"
+    },
+    {
+      "id": "GCA010",
+      "severity": "warning",
+      "line": 11,
+      "message": "extrude ends at X30.00 Y30.00, outside bed 20x20"
+    },
+    {
+      "id": "GCA006",
+      "severity": "warning",
+      "line": 12,
+      "message": "flow 6.36 mm3/s > 2.00"
+    },
+    {
+      "id": "GCA010",
+      "severity": "warning",
+      "line": 12,
+      "message": "extrude ends at X10.00 Y30.00, outside bed 20x20"
+    },
+    {
+      "id": "GCA006",
+      "severity": "warning",
+      "line": 13,
+      "message": "flow 6.36 mm3/s > 2.00"
+    },
+    {
+      "id": "GCA006",
+      "severity": "warning",
+      "line": 18,
+      "message": "flow 6.36 mm3/s > 2.00"
+    },
+    {
+      "id": "GCA010",
+      "severity": "warning",
+      "line": 18,
+      "message": "extrude ends at X30.00 Y10.00, outside bed 20x20"
+    },
+    {
+      "id": "GCA006",
+      "severity": "warning",
+      "line": 19,
+      "message": "flow 6.36 mm3/s > 2.00"
+    },
+    {
+      "id": "GCA010",
+      "severity": "warning",
+      "line": 19,
+      "message": "extrude ends at X30.00 Y30.00, outside bed 20x20"
+    },
+    {
+      "id": "GCA006",
+      "severity": "warning",
+      "line": 20,
+      "message": "flow 6.36 mm3/s > 2.00"
+    },
+    {
+      "id": "GCA010",
+      "severity": "warning",
+      "line": 20,
+      "message": "extrude ends at X10.00 Y30.00, outside bed 20x20"
+    },
+    {
+      "id": "GCA006",
+      "severity": "warning",
+      "line": 21,
+      "message": "flow 6.36 mm3/s > 2.00"
+    },
+    {
+      "id": "GCA006",
+      "severity": "warning",
+      "line": 26,
+      "message": "flow 6.36 mm3/s > 2.00"
+    },
+    {
+      "id": "GCA010",
+      "severity": "warning",
+      "line": 26,
+      "message": "extrude ends at X30.00 Y10.00, outside bed 20x20"
+    },
+    {
+      "id": "GCA006",
+      "severity": "warning",
+      "line": 27,
+      "message": "flow 6.36 mm3/s > 2.00"
+    },
+    {
+      "id": "GCA010",
+      "severity": "warning",
+      "line": 27,
+      "message": "extrude ends at X30.00 Y30.00, outside bed 20x20"
+    },
+    {
+      "id": "GCA006",
+      "severity": "warning",
+      "line": 28,
+      "message": "flow 6.36 mm3/s > 2.00"
+    },
+    {
+      "id": "GCA010",
+      "severity": "warning",
+      "line": 28,
+      "message": "extrude ends at X10.00 Y30.00, outside bed 20x20"
+    },
+    {
+      "id": "GCA006",
+      "severity": "warning",
+      "line": 29,
+      "message": "flow 6.36 mm3/s > 2.00"
+    },
+    {
+      "id": "GCA002",
+      "severity": "warning",
+      "line": 32,
+      "message": "unsupported command M84; ignored"
+    }
+  ]
+}

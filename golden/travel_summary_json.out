@@ -1,0 +1,35 @@
+{
+  "totals": {
+    "moves": 3,
+    "time_feed_s": 0.9414213562373095,
+    "time_accel_s": 1.2414213562373095,
+    "extruded_mm": 0.0,
+    "retracted_mm": 0.0,
+    "filament_mm": 0.0,
+    "volume_mm3": 0.0,
+    "mass_g": 0.0,
+    "peak_flow_mm3_s": null,
+    "peak_flow_line": null,
+    "retractions": 0,
+    "layers": 0
+  },
+  "preamble": {
+    "index": 0,
+    "z": null,
+    "height": null,
+    "extruded_mm": 0.0,
+    "t_accel_s": 1.2414213562373095,
+    "t_feed_s": 0.9414213562373095,
+    "peak_flow": null,
+    "retractions": 0
+  },
+  "layers": [],
+  "findings": [
+    {
+      "id": "GCA009",
+      "severity": "error",
+      "line": null,
+      "message": "file has no extrude moves"
+    }
+  ]
+}
